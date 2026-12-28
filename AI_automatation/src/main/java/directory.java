@@ -9,7 +9,7 @@ public class directory {
             Files.createDirectories(directory);
             System.out.println("Directory created successfully!");
         } catch (IOException e) {
-            System.out.println("Error creating directory: " + e.getMessage());
+            System.out.println("Error creating directory: " + e.getMessage());///completed
         }
     }
 }
